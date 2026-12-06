@@ -83,6 +83,19 @@ device was revoked and must not be retried.
 Lua: tabs. JavaScript: two-space ES modules, Node built-ins only. Markdown: full lines, no hard wrapping. Add a test
 only for logic that could regress unnoticed (parsing, bell rules, crypto agreement).
 
+## Core flows
+
+What players rely on, each walked by a forever_sim scenario (`addon/KilnForever/tests/sim`). Keep each working; a change
+that touches one runs its scenario, and a fix to a flow adds or updates the scenario in the same PR.
+
+- Open and close the session window with the /kiln command, in and out of combat: `tests/sim/window_scenario.lua`
+- Start an agent session with /kiln new with text: `tests/sim/new_session_scenario.lua`
+- Open the settings page from /kiln settings through ForeverCore's secure opener: `tests/sim/settings_scenario.lua`
+- Show and hide the tracker section with /kiln tracker, across a reload: `tests/sim/tracker_scenario.lua`
+
+Run them from `addon/KilnForever` with `luajit <forever-core>/.agents/skills/wow-forever-addon/tooling/forever_sim/run.lua`
+(after `fetch.py` fills `tools/.cache`, never committed).
+
 ## Standards
 
 - `repo-standards`: the RS-* requirements every cjber and agent-labs-dev repo meets; its `audit.py` checks this repo.
