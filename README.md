@@ -1,22 +1,16 @@
-<div align="center">
+<p align="center"><img src="https://raw.githubusercontent.com/cjber/kiln-forever/main/addon/KilnForever/media/icon-400.png" width="96" alt=""></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg">
-  <img src="assets/wordmark.svg" alt="Kiln Forever" width="420">
-</picture>
+<h1 align="center">Kiln Forever</h1>
 
-**Your kiln agent sessions, inside WoW: Forever.**
+<p align="center">Your kiln agent sessions, inside WoW: Forever</p>
 
-See what every Claude, Codex, OpenCode and Pi session is doing from the shared Forever tracker, read and answer them
-in a window built from Blizzard's own templates, and answer their questions without leaving the game.
-
-![platform](https://img.shields.io/badge/platform-linux%20%2B%20hyprland-475569?style=flat-square)
-![game](https://img.shields.io/badge/wow-forever%2016001-475569?style=flat-square)
-![license](https://img.shields.io/badge/license-MIT-475569?style=flat-square)
-
-</div>
-
----
+<p align="center">
+See what every Claude, Codex, OpenCode and Pi session is doing from the shared Forever tracker, read and answer them in a window built from Blizzard's own templates, and answer their questions without leaving the game.<br>
+<a href="https://github.com/cjber/kiln-forever/actions/workflows/ci.yml"><img src="https://github.com/cjber/kiln-forever/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="https://github.com/cjber/kiln-forever/releases/latest"><img src="https://img.shields.io/github/v/release/cjber/kiln-forever" alt="Latest release"></a>
+<img src="https://img.shields.io/badge/platform-linux%20%2B%20hyprland-475569" alt="Linux with Hyprland">
+<img src="https://img.shields.io/badge/wow-forever%2016001-475569" alt="WoW: Forever 16001">
+</p>
 
 ## Screenshots
 
@@ -24,7 +18,13 @@ in a window built from Blizzard's own templates, and answer their questions with
 
 The main window: every session kiln knows about on the left, and the selected session's transcript and message box on the right.
 
-## Why Kiln Forever
+![A Kiln Forever toast reading Needs you, with the session's name](docs/screenshots/toast.png)
+
+The toast that fires when a session finishes or needs you. It waits until combat ends.
+
+These images are generated previews of the Kiln Forever UI.
+
+## Features
 
 - **One list for every agent.** The window shows each session [kiln](https://github.com/cjber/kiln) knows about, grouped
   into Working, Needs you, Open and Done, with its agent, repository and branch.
@@ -66,7 +66,7 @@ Kiln Forever needs [Forever Core](https://www.curseforge.com/wow/addons/foreverc
 | `/kiln report` | Open a report with diagnostics, selected so you can copy it into a bug report. |
 | `/kiln issue` | Open a ready-made GitHub issue for a bug or a feature request. |
 | `/kiln debug [pin \| off \| show]` | Turn the shared debug log on for this session, keep it on, turn it off, or open its latest lines in the report window. |
-| `/kiln unlock` | Unlock the tracker. Right-click its header to detach it from the quests, then drag its grip. |
+| `/kiln unlock` | Make the tracker draggable. Right-click its header to detach it from the quests, then drag its grip. |
 
 ![The Kiln Forever tracker section under the quests](docs/screenshots/tracker.png)
 
